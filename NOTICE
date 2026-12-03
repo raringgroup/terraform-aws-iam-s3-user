@@ -1,0 +1,13 @@
+terraform-aws-iam-s3-user
+Copyright 2026 Raring Group LLC
+
+This product includes software developed by Raring Group LLC (https://github.com/raringgroup).
+
+Portions of this software are derived from terraform-aws-iam-s3-user (https://github.com/cloudposse/terraform-aws-iam-s3-user),
+Copyright 2018-2019 Cloud Posse, LLC, licensed under the Apache License, Version 2.0.
+The file _context.tf (and examples/*/_context.tf) is derived from terraform-null-label (https://github.com/cloudposse/terraform-null-label), Copyright 2017-2020 Cloud Posse, LLC.
+Modifications by Raring Group LLC:
+- Replaced the Cloud Posse null-label context with the Raring Group context module (terraform-null-context).
+- Replaced the cloudposse/iam-system-user module with plain aws_iam_user, aws_iam_access_key and aws_ssm_parameter resources, so the module has no external module or provider dependencies.
+- Removed the Cloud Posse build-harness, generated README sources, test harness, Atmos configuration and shared CI workflows; added a local lint Makefile.
+- The example passes the Raring Group context to the module (module.context.self) and renames context.tf to _context.tf.
